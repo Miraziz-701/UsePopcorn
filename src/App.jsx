@@ -18,7 +18,7 @@ function App() {
   useEffect(() => {
     try {
       setLoading(true);
-      fetch(`http://www.omdbapi.com/?apikey=12cba454&s=${query}`)
+      fetch(`https://www.omdbapi.com/?apikey=12cba454&s=${query}`)
         .then((res) => res.json())
         .then((data) => {
           if (data.Error) {
