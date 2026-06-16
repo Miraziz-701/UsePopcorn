@@ -1,0 +1,13 @@
+.box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.container {
+  background: #0f172a;
+  min-height: 100vh;
+  color: #e2e8f0;
+  font-family: Arial, sans-serif;
+}

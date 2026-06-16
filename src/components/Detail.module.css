@@ -1,0 +1,64 @@
+.detail {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 20px;
+  border-radius: 16px;
+  height: 100%;
+}
+
+.backBtn {
+  background: #334155;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.backBtn:hover {
+  background: #475569;
+}
+
+.card {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 14px;
+}
+
+.poster {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.title {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.text {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 6px;
+}
+
+.btn {
+  margin-top: 15px;
+  background: #22c55e;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #16a34a;
+}
+
+.loading {
+  text-align: center;
+  padding: 20px;
+  color: #94a3b8;
+}

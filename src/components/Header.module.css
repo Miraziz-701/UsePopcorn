@@ -1,0 +1,43 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background: #0f172a;
+  color: #e2e8f0;
+  border-bottom: 1px solid #1e293b;
+}
+
+/* LOGO */
+.header h1 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #38bdf8;
+  letter-spacing: 1px;
+}
+
+/* INPUT */
+.header input {
+  width: 300px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #1e293b;
+  color: white;
+  transition: 0.2s;
+}
+
+.header input:focus {
+  background: #334155;
+  transform: scale(1.02);
+}
+
+/* RESULT TEXT */
+.results {
+  font-size: 14px;
+  color: #94a3b8;
+  padding: 6px 10px;
+  background: #1e293b;
+  border-radius: 8px;
+}
